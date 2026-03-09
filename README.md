@@ -15,3 +15,7 @@ cp violet-void-theme.rasi ~/.config/rofi/themes/
 ## License
 
 MIT
+
+---
+
+Part of the [Violet Void Theme Monorepo](https://github.com/aaronedev/violet-void-monorepo).
